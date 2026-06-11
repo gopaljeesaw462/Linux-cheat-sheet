@@ -1,0 +1,29 @@
+Ownership: Each file or directory has assigned with 3 types of owners i. User: Owner of the file who created it. ii. Group: Group of users with the same access permissions to the file or directory. iii. Other: Applies to all other users on the system
+
+Permissions: Each file or directory has following permissions for the above 3 types of owners.
+
+i. Read: Give you the authority to open and read a file and lists its content for a directory.
+
+ii. Write: Give you the authority to modify the contents of a file and add, remove and rename files stored in the directory.
+
+iii. Execute: Give you the authority to run the program in Unix/Linux.
+  r = read permission
+
+  w = write permission
+
+  x = execute permission
+
+  \- = no permission
+  The chmod command is used to change the access mode of a file. 
+  chmod [reference][operator][mode] file...
+
+Example
+chmod ugo-rwx test.txt
+ chmode 764 test.txt   #Absolute mode: The file permissions will be represented in a three-digit octal number.
+ It is possible to change the the ownership and group of a file/directory using chown command.
+ chown user filename
+chown user:group filename
+
+Example:
+chown John test.txt
+chown John:Admin test.txt
