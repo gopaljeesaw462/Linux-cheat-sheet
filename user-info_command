@@ -1,0 +1,7 @@
+commands:
+5whoami: It display the system’s username
+$ whoami
+Gopal
+id: It display the user identification(the real and effective user and group IDs) information
+users: Displays usernames of all users currently logged on the system.
+lastlog: The laqstlog command is used to find the details of a recent login of all users or of a given user.
