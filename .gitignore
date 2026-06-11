@@ -1,0 +1,5 @@
+pass.txt
+*.log
+*.temp
+/secrets/
+.env
