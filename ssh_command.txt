@@ -35,3 +35,15 @@ Restart SSH service: You need to restart the service in Linux after making chang
 sudo ssh service restart
 (or)
 sudo sshd service restart
+
+Start and enable the SSH service:
+sudo systemctl start sshd
+sudo systemctl enable sshd
+
+Check status:
+sudo systemctl status sshd
+
+Example 1: Connect to a Remote Server Using SSH
+Username > vboxuser
+Server IP > 10.0.2.15
+ssh vboxuser@10.0.2.15
