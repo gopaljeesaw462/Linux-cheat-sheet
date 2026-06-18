@@ -1,0 +1,23 @@
+commands
+pwd 
+The pwd(Present Working Directory) command is used to print the name of the present/current working directory starting from the root.
+ls: The ls command is used to list files or directories.
+mkdir The mkdir(make directory) command allows users to create directories or folders.
+$ mkdir ubuntu
+$ ls
+ubuntu
+rmdir: The rmdir(remove directories) is used to remove empty directories.
+rmdir FolderName
+rmdir FolderName1 FolderName2 FolderName3\
+rmdir FolderName1 FolderName2 FolderName3
+rm file_name
+Remove file forcefully
+rm -f filename
+rm -r myDir  Remove directory: The rm command with -r option is used to remove the directory and its contents recursively.
+rm -rf myDir   Remove directory forcefully:
+touch: The touch command is is used to create, change and modify timestamps of a file without any content.
+
+touch file_name
+touch file1_name file2_name file3_name
+View file contents: 
+cat file_name1 file_name2
